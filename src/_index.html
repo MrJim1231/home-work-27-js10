@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+  <script src="https://kit.fontawesome.com/60c9a42385.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Розмітка не використовується у тестуванні, але ви можете писати тут потрібний вам HTML та перевіряти його у браузері разом із логікою слайдера у main.js -->
+  <div id="carousel">
+    <div id="slides-container">
+      <div class="slide active"></div>
+      <div class="slide"></div>
+      <div class="slide"></div>
+      <div class="slide"></div>
+      <div class="slide"></div>
+    </div>
+    <div id="indicators-container">
+      <div class="indicator active" data-slide-to="0"></div>
+      <div class="indicator" data-slide-to="1"></div>
+      <div class="indicator" data-slide-to="2"></div>
+      <div class="indicator" data-slide-to="3"></div>
+      <div class="indicator" data-slide-to="4"></div>
+    </div>
+
+    <div id="controls-container">
+      <button id="pause-btn"><i class="fas fa-pause"></i></button>
+      <button id="prev-btn"><i class="fa-solid fa-arrow-left"></i></button>
+      <button id="next-btn"><i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+  </div>
+  <!-- Розташування та імя файлу скрипта змінювати неможна -->
+  <script src="main.js" type="module"></script>
+
+</body>
+
+</html>
